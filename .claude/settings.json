@@ -31,11 +31,26 @@
         "/Users/timbeaulac/Development/sawroof/cr-gate-test/.git/hooks",
         "/Users/timbeaulac/Development/sawroof/cr-gate-test/.worktrees",
         "/Users/timbeaulac/Development/sawroof/cr-gate-test/.sawroof.toml",
-        "/Users/timbeaulac/Development/sawroof/cr-gate-test/.claude"
+        "/Users/timbeaulac/Development/sawroof/cr-gate-test/.claude",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/refs/heads/main",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/refs/heads/main.lock",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/logs/refs/heads/main",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/packed-refs",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/HEAD",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/HEAD.lock",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/config",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/config.lock",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.git/hooks",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.worktrees",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.sawroof.toml",
+        "/home/timbeaulac/Development/sawroof/cr-gate-test/.claude",
+        "/home/timbeaulac/.local/share/sawroof",
+        "/home/timbeaulac/.local/share/agentkit"
       ],
       "allowWrite": [
         "/Users/timbeaulac/.local/state/sawroof/broker/-Users-timbeaulac-Development-cr-gate-test",
-        "/Users/timbeaulac/.local/state/sawroof/broker/-Users-timbeaulac-Development-sawroof-cr-gate-test"
+        "/Users/timbeaulac/.local/state/sawroof/broker/-Users-timbeaulac-Development-sawroof-cr-gate-test",
+        "/home/timbeaulac/.local/state/sawroof/broker/-home-timbeaulac-Development-sawroof-cr-gate-test"
       ]
     },
     "network": {
@@ -96,7 +111,33 @@
       "Edit(//Users/timbeaulac/Development/sawroof/cr-gate-test/.git/config.lock)",
       "Write(//Users/timbeaulac/Development/sawroof/cr-gate-test/.git/config.lock)",
       "Edit(//Users/timbeaulac/Development/sawroof/cr-gate-test/.git/hooks)",
-      "Write(//Users/timbeaulac/Development/sawroof/cr-gate-test/.git/hooks)"
+      "Write(//Users/timbeaulac/Development/sawroof/cr-gate-test/.git/hooks)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/refs/heads/main)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/refs/heads/main)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/refs/heads/main.lock)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/refs/heads/main.lock)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/logs/refs/heads/main)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/logs/refs/heads/main)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/packed-refs)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/packed-refs)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/HEAD)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/HEAD)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/HEAD.lock)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/HEAD.lock)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/config)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/config)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/config.lock)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/config.lock)",
+      "Edit(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/hooks)",
+      "Write(//home/timbeaulac/Development/sawroof/cr-gate-test/.git/hooks)",
+      "Edit(//home/timbeaulac/.local/share/sawroof)",
+      "Write(//home/timbeaulac/.local/share/sawroof)",
+      "Edit(//home/timbeaulac/.local/share/sawroof/**)",
+      "Write(//home/timbeaulac/.local/share/sawroof/**)",
+      "Edit(//home/timbeaulac/.local/share/agentkit)",
+      "Write(//home/timbeaulac/.local/share/agentkit)",
+      "Edit(//home/timbeaulac/.local/share/agentkit/**)",
+      "Write(//home/timbeaulac/.local/share/agentkit/**)"
     ]
   }
 }
