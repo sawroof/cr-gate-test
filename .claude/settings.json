@@ -45,12 +45,25 @@
         "/home/timbeaulac/Development/sawroof/cr-gate-test/.sawroof.toml",
         "/home/timbeaulac/Development/sawroof/cr-gate-test/.claude",
         "/home/timbeaulac/.local/share/sawroof",
-        "/home/timbeaulac/.local/share/agentkit"
+        "/home/timbeaulac/.local/share/agentkit",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/refs/heads/main",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/refs/heads/main.lock",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/logs/refs/heads/main",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/packed-refs",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/HEAD",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/HEAD.lock",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/config",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/config.lock",
+        "/home/timbeaulac/sawroof/cr-gate-test/.git/hooks",
+        "/home/timbeaulac/sawroof/cr-gate-test/.worktrees",
+        "/home/timbeaulac/sawroof/cr-gate-test/.sawroof.toml",
+        "/home/timbeaulac/sawroof/cr-gate-test/.claude"
       ],
       "allowWrite": [
         "/Users/timbeaulac/.local/state/sawroof/broker/-Users-timbeaulac-Development-cr-gate-test",
         "/Users/timbeaulac/.local/state/sawroof/broker/-Users-timbeaulac-Development-sawroof-cr-gate-test",
-        "/home/timbeaulac/.local/state/sawroof/broker/-home-timbeaulac-Development-sawroof-cr-gate-test"
+        "/home/timbeaulac/.local/state/sawroof/broker/-home-timbeaulac-Development-sawroof-cr-gate-test",
+        "/home/timbeaulac/.local/state/sawroof/broker/-home-timbeaulac-sawroof-cr-gate-test"
       ]
     },
     "network": {
@@ -137,7 +150,25 @@
       "Edit(//home/timbeaulac/.local/share/agentkit)",
       "Write(//home/timbeaulac/.local/share/agentkit)",
       "Edit(//home/timbeaulac/.local/share/agentkit/**)",
-      "Write(//home/timbeaulac/.local/share/agentkit/**)"
+      "Write(//home/timbeaulac/.local/share/agentkit/**)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/refs/heads/main)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/refs/heads/main)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/refs/heads/main.lock)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/refs/heads/main.lock)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/logs/refs/heads/main)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/logs/refs/heads/main)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/packed-refs)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/packed-refs)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/HEAD)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/HEAD)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/HEAD.lock)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/HEAD.lock)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/config)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/config)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/config.lock)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/config.lock)",
+      "Edit(//home/timbeaulac/sawroof/cr-gate-test/.git/hooks)",
+      "Write(//home/timbeaulac/sawroof/cr-gate-test/.git/hooks)"
     ]
   }
 }
