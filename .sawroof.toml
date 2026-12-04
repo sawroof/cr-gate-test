@@ -5,7 +5,7 @@ main_branch  = "main"
 profile      = "none"         # toolchain profile (kit profiles/*.toml: go, node, none); init writes the detected one
 test_cmd     = "sh test.sh"     # run sandboxed by the dispatcher; its result gates every dispatch
 worker_model = "sonnet"         # sonnet | opus | haiku | claude-*; `--model` overrides per task
-max_workers  = 3                # concurrent workers for this repo (global cap: $SAWROOF_MAX_WORKERS, default 4)
+max_workers  = 6 # concurrent workers for this repo (global cap: $SAWROOF_MAX_WORKERS, default 4)
 max_retries  = 2                # extra worker attempts after failing tests / an invalid result
 
 # Extra permission rules for workers, e.g. "Bash(npm *)", "Bash(cargo test *)".
