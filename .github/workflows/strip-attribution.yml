@@ -12,6 +12,14 @@ concurrency:
   group: strip-attribution-${{ github.event.pull_request.number }}
 jobs:
   strip:
+    # Skip the job, and the runner minute GitHub bills for even a 2-second job, when the event's body has no
+    # attribution: most edits have none. The step still reads the live body before writing.
+    if: >-
+      contains(github.event.pull_request.body, 'claude.ai/code') ||
+      contains(github.event.pull_request.body, 'Claude Code') ||
+      contains(github.event.pull_request.body, 'Co-Authored-By: Claude') ||
+      contains(github.event.pull_request.body, 'Claude-Session:') ||
+      contains(github.event.pull_request.body, 'claude-projects-attribution')
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     steps:
