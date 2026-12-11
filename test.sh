@@ -6,6 +6,8 @@ set -e
 [ "$(sh greet.sh --shout)" = "HELLO, WORLD" ]
 [ "$(sh greet.sh --shout --polite ada)" = "GOOD DAY, ADA" ]
 [ "$(sh greet.sh --polite ada)" = "good day, ada" ]
+[ "$(sh greet.sh --hi ada)" = "hi, ada" ]
+[ "$(sh greet.sh --shout --hi)" = "HI, WORLD" ]
 [ "$(sh greet.sh --loud ada)" = "hello, ada!" ]
 [ "$(sh greet.sh --ask ada)" = "hello, ada?" ]
 [ "$(sh greet.sh --wave ada)" = "hello, ada o/" ]

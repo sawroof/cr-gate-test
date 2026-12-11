@@ -1,5 +1,5 @@
 #!/bin/sh
-# Prints a greeting. --shout upper-cases it; --polite (after --shout) says "good day".
+# Prints a greeting. --shout upper-cases it; --polite or --hi (after --shout) says "good day" or "hi".
 shout=
 if [ "$1" = "--shout" ]; then
   shout=1
@@ -8,6 +8,9 @@ fi
 greeting=hello
 if [ "$1" = "--polite" ]; then
   greeting="good day"
+  shift
+elif [ "$1" = "--hi" ]; then
+  greeting=hi
   shift
 fi
 end=
